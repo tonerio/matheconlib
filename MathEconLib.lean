@@ -68,7 +68,11 @@ public import MathEconLib.DynamicProgramming.Bellman
 public import MathEconLib.DynamicProgramming.StochasticBellman
 public import MathEconLib.FairDivision
 public import MathEconLib.FairDivision.Indivisible.Basic
+public import MathEconLib.FairDivision.Indivisible.Bivalued
 public import MathEconLib.FairDivision.Indivisible.Fairness
+public import MathEconLib.FairDivision.Indivisible.Incentives
+public import MathEconLib.FairDivision.Indivisible.Neutrality
+public import MathEconLib.FairDivision.Indivisible.PriorityRule
 public import MathEconLib.FairDivision.Indivisible.RoundRobin
 public import MathEconLib.ForMathlib.AbsolutelyContinuous
 public import MathEconLib.ForMathlib.Analysis.Convex.Hinge

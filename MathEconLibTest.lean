@@ -50,6 +50,8 @@ import MathEconLibTest.DynamicProgramming.Bellman
 import MathEconLibTest.DynamicProgramming.StochasticBellman
 import MathEconLibTest.Econometrics.BoundedExclusion
 import MathEconLibTest.Econometrics.FrischWaughLovell
+import MathEconLibTest.FairDivision.Bivalued
+import MathEconLibTest.FairDivision.BivaluedCompatibility
 import MathEconLibTest.FairDivision.Compatibility
 import MathEconLibTest.FairDivision.RoundRobin
 import MathEconLibTest.ForMathlib.Combinatorics.Quiver.Path.Potential
